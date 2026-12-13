@@ -1,0 +1,40 @@
+{
+  "launches": [
+    {
+      "time": "2026-12-13T10:34:11",
+      "argv": [
+        "/home/renku/work/RL-P46-2026/run_envs.py",
+        "--overestimation",
+        "--envs",
+        "Swimmer-v5",
+        "--policies",
+        "TD3",
+        "--seeds",
+        "10",
+        "--first_seed",
+        "0",
+        "--workers",
+        "10",
+        "--tag",
+        "swimmer_td3_nocdq",
+        "--",
+        "--no_cdq"
+      ],
+      "git_commit": "c4ef33c5c60cddc80ae803ea667a6a8a2ff4b5b5",
+      "versions": {
+        "python": "3.13.18",
+        "numpy": "2.5.5",
+        "torch": "2.15.0+cpu",
+        "gymnasium": "1.4.0",
+        "mujoco": "4.0.1",
+        "Box2D": "2.3.10"
+      },
+      "machine": {
+        "platform": "Linux-5.15.0-1126-azure-x86_64-with-glibc2.39",
+        "processor": "x86_64",
+        "cpus": 16
+      }
+    }
+  ],
+  "runs": {}
+}
